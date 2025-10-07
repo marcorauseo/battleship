@@ -1,0 +1,5 @@
+com\odigeo\interview\coding\battleshipcomputerservice\controller\KafkaMDBTest.class
+com\odigeo\interview\coding\battleshipcomputerservice\service\CoordinateServiceTest.class
+com\odigeo\interview\coding\battleshipcomputerservice\controller\EngineeringControllerTest.class
+com\odigeo\interview\coding\battleshipcomputerservice\service\BattleshipServiceTest.class
+com\odigeo\interview\coding\battleshipcomputerservice\service\BattleshipClientTest.class

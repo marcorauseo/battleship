@@ -1,0 +1,10 @@
+C:\Users\Marco\Desktop\Basi di dati\workspace\coding-interview-battleship\battleship-api\src\main\java\com\odigeo\interview\coding\battleshipapi\contract\DeployShipsCommand.java
+C:\Users\Marco\Desktop\Basi di dati\workspace\coding-interview-battleship\battleship-api\src\main\java\com\odigeo\interview\coding\battleshipapi\contract\ErrorResponse.java
+C:\Users\Marco\Desktop\Basi di dati\workspace\coding-interview-battleship\battleship-api\src\main\java\com\odigeo\interview\coding\battleshipapi\contract\GameFireCommand.java
+C:\Users\Marco\Desktop\Basi di dati\workspace\coding-interview-battleship\battleship-api\src\main\java\com\odigeo\interview\coding\battleshipapi\contract\GameFireResponse.java
+C:\Users\Marco\Desktop\Basi di dati\workspace\coding-interview-battleship\battleship-api\src\main\java\com\odigeo\interview\coding\battleshipapi\contract\GameJoinCommand.java
+C:\Users\Marco\Desktop\Basi di dati\workspace\coding-interview-battleship\battleship-api\src\main\java\com\odigeo\interview\coding\battleshipapi\contract\GameResponse.java
+C:\Users\Marco\Desktop\Basi di dati\workspace\coding-interview-battleship\battleship-api\src\main\java\com\odigeo\interview\coding\battleshipapi\contract\GameStartCommand.java
+C:\Users\Marco\Desktop\Basi di dati\workspace\coding-interview-battleship\battleship-api\src\main\java\com\odigeo\interview\coding\battleshipapi\event\GameCreatedEvent.java
+C:\Users\Marco\Desktop\Basi di dati\workspace\coding-interview-battleship\battleship-api\src\main\java\com\odigeo\interview\coding\battleshipapi\event\GameFireEvent.java
+C:\Users\Marco\Desktop\Basi di dati\workspace\coding-interview-battleship\battleship-api\src\main\java\com\odigeo\interview\coding\battleshipapi\event\KafkaEvent.java

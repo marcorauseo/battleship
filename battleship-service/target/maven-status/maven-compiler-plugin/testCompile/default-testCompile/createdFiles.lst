@@ -1,0 +1,9 @@
+com\odigeo\interview\coding\battleshipservice\controller\EngineeringControllerTest.class
+com\odigeo\interview\coding\battleshipservice\service\KafkaProducerServiceTest.class
+com\odigeo\interview\coding\battleshipservice\util\ShipDeploymentBuilder.class
+com\odigeo\interview\coding\battleshipservice\service\FieldServiceTest.class
+com\odigeo\interview\coding\battleshipservice\controller\GameControllerTest.class
+com\odigeo\interview\coding\battleshipservice\repository\GameRepositoryImplTest.class
+com\odigeo\interview\coding\battleshipservice\service\GameServiceTest.class
+com\odigeo\interview\coding\battleshipservice\service\CoordinateServiceTest.class
+com\odigeo\interview\coding\battleshipservice\util\ShipDeploymentValidatorTest.class

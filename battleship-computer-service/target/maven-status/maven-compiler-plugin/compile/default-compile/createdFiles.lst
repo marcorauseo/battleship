@@ -1,0 +1,9 @@
+com\odigeo\interview\coding\battleshipcomputerservice\util\BattleshipClientCommandBuilder.class
+com\odigeo\interview\coding\battleshipcomputerservice\service\BattleshipClient.class
+com\odigeo\interview\coding\battleshipcomputerservice\exception\ClientException.class
+com\odigeo\interview\coding\battleshipcomputerservice\controller\EngineeringController.class
+com\odigeo\interview\coding\battleshipcomputerservice\service\BattleshipService.class
+com\odigeo\interview\coding\battleshipcomputerservice\JaxRsActivator.class
+com\odigeo\interview\coding\battleshipcomputerservice\util\ComputerConfiguration.class
+com\odigeo\interview\coding\battleshipcomputerservice\service\CoordinateService.class
+com\odigeo\interview\coding\battleshipcomputerservice\controller\KafkaMDB.class
